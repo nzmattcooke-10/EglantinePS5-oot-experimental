@@ -1,3 +1,4 @@
+# Dedicated build of oot-standard-ps5 source at 87b94fcc32d47a31fa57ed3f77d79e66367749d9.
 name: Release build
 
 # Builds the release ZIP (make release, which fetches pinned dependencies; docs/BUILDING.md) on a
